@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FoodieBay | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 class="main-heading">Welcome Admin 👋 Let’s order something delicious 🍕</h1>
+
+<h2 class="section veg">🥗 Veg Items</h2>
+<div class="items">
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1601924582975-7aa2f8c4b21f">
+        <h3>Pizza</h3>
+        <p>₹250</p>
+        <div class="qty">
+            <button onclick="changeQty('pizza',-1)">−</button>
+            <span id="pizza">0</span>
+            <button onclick="changeQty('pizza',1)">+</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349">
+        <h3>Burger</h3>
+        <p>₹180</p>
+        <div class="qty">
+            <button onclick="changeQty('burger',-1)">−</button>
+            <span id="burger">0</span>
+            <button onclick="changeQty('burger',1)">+</button>
+        </div>
+    </div>
+</div>
+
+<h2 class="section nonveg">🍗 Non-Veg Items</h2>
+<div class="items">
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1604909053196-7e3d7cde1d1d">
+        <h3>Chicken Momos</h3>
+        <p>₹220</p>
+        <div class="qty">
+            <button onclick="changeQty('momos',-1)">−</button>
+            <span id="momos">0</span>
+            <button onclick="changeQty('momos',1)">+</button>
+        </div>
+    </div>
+</div>
+
+<button class="cart-btn" onclick="viewCart()">🛒 View Cart (<span id="count">0</span>)</button>
+
+<script src="script.js"></script>
+</body>
+</html>
